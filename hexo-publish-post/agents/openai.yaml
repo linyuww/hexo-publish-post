@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hexo Publish Post"
+  short_description: "Publish and categorize a local Markdown document in a Hexo blog"
+  default_prompt: "Use $hexo-publish-post to publish and categorize my latest Markdown note to my Hexo blog."
